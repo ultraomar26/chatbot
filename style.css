@@ -1,0 +1,111 @@
+.input {
+    width: 80%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    position: fixed;      /* Add this */
+    bottom: 20px;         /* Distance from bottom */
+    left: 45%;            /* Center horizontally */
+    transform: translateX(-50%); /* Center horizontally */
+    margin: 0;            /* Remove margins */
+    z-index: 100;         /* Ensure it's above other elements */
+}
+.send {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    position: fixed; 
+    bottom: 20px;
+    right: 20px;     
+    left: 90%;       
+}
+body {
+    background: linear-gradient(120deg, #181818 0%, #232526 100%);
+    color: #e0e0e0;
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.user-message {
+    background: #232526;
+    color: #e0e0e0;
+    padding: 10px 16px;
+    border-radius: 8px;
+    margin: 8px 0 8px auto;
+    max-width: 70%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    text-align: right;
+}
+
+.bot-message {
+    background: #181818;
+    color: #90caf9;
+    padding: 10px 16px;
+    border-radius: 8px;
+    margin: 8px auto 8px 0;
+    max-width: 70%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    text-align: left;
+}
+.back {
+    position: fixed;
+    top: 50%; /* Center vertically */
+    left: 50%; /* Center horizontally */
+    transform: translate(-50%, -50%);
+    background-color: #181818;
+    box-shadow: 0 4px 8px #181818;
+    text-align: center;
+    z-index: 10; /* Ensure it appears above other elements */
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 600px;   
+    right: 50%; /* Adjusted to avoid overlap with input */
+    left: 50%; /* Center horizontally */
+    transform: translateX(-50%);
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 600px;
+    color: #fff;
+}
+.chooseies {
+    position: fixed;
+    bottom: 20px;;
+    left: 50%; /* Center horizontally */
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 10; /* Ensure it appears above other elements */
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 600px;
+}
+#customerservice {
+    position: fixed;
+    bottom: 20px;
+    left: 70%; /* Center horizontally */
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 10; /* Ensure it appears above other elements */
+    padding: 20px;
+    border-radius: 10px;
+    width: 30%;
+    max-width: 600px;
+}
+#yourplan{
+    position: fixed;
+    bottom: 20px;
+    left: 30%; /* Center horizontally */
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 10; /* Ensure it appears above other elements */
+    padding: 20px;
+    border-radius: 10px;
+    width: 20%;
+    max-width: 600px;
+}
